@@ -1,0 +1,17 @@
+.languageButton {
+  border: none;
+  border-radius: 6px;
+  padding: 0.75rem 1rem;
+  background-color: #f0f0f0;
+  color: black;
+}
+.activeLanguage {
+  background-color: blue;
+  color: white;
+}
+
+.languageButtons {
+    display: flex;
+    gap: 5px;
+    flex-wrap: wrap;
+}
