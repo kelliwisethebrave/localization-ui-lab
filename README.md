@@ -6,7 +6,7 @@ This project applies my professional localization engineering experience to reus
 
 ## Live Demo
 
-[View Localization UI Lab](YOUR_VERCEL_URL)
+[View Localization UI Lab](https://localization-ui-lab.vercel.app/)
 
 ## Preview
 
