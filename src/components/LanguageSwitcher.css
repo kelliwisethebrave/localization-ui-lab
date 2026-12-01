@@ -25,4 +25,29 @@ button {
 /*allows the button to grow naturally with its text, up to the available container width
 
 In a larger application, I would recommend using a component-specific class, such as .language-switcher__button, instead of styling every button globally.
-/
+*/
+
+.language-switcher h1,
+.language-switcher h3 {
+  font-size: 1.5rem;
+  margin: 0 0 8px;
+}
+
+.language-switcher p {
+  margin: 0 0 16px;
+}
+
+.language-switcher__button {
+  max-width: 100%;
+  padding: 0.75rem 1rem;
+  border: none;
+  border-radius: 6px;
+  background-color: var(--color-primary);
+  color: white;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.language-switcher__button:hover {
+  background-color: var(--color-primary-hover);
+}

@@ -15,7 +15,8 @@ function LanguageSwitcher() {
     fr: {
       greeting: "Bienvenue",
       //greeting: "Bienvenue dans votre espace de gestion des appareils",
-      // description is intentionally missing
+      // description is intentionally missing (testing)
+      description: "Gérer vos appareils",
       cancel: "Annuler",
       changeLanguage: "Passer en anglais",
       //button: "Revenir à la version anglaise de l’application",
@@ -28,13 +29,13 @@ function LanguageSwitcher() {
 
   return (
     <div>
-      <h1>{translations[language].greeting}</h1>
+      <h3>{translations[language].greeting}</h3>
 
       <p>
         {translations[language]?.description ?? translations.en.description}
       </p>
 
-      <button onClick={switchLanguage}>{translations[language].changeLanguage}</button>
+      <button className="language-switcher__button" onClick={switchLanguage}>{translations[language].changeLanguage}</button>
     </div>
   );
 }

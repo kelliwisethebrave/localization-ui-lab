@@ -2,10 +2,10 @@ import "./SettingsCard.css";
 
 function SettingsCard({ title, description, buttonLabel }) {
   return (
-    <div className="card">
+    <div className="settings-card">
       <div className="cardText">
-        <p className="title">{title}</p>
-        <p className="description">{description}</p>
+        <p className="settings-card__title">{title}</p>
+        <p className="settings-card__description">{description}</p>
       </div>
       <button className="saveButton save">{buttonLabel}</button>
     </div>
