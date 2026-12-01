@@ -3,6 +3,7 @@ import LanguageSwitcher from "./components/LanguageSwitcher";
 import SettingsCard from "./components/SettingsCard";
 import "./App.css";
 import { Languages } from "lucide-react";
+import { Analytics } from "@vercel/analytics/react";
 
 function App() {
   const translations = {
@@ -72,6 +73,7 @@ function App() {
           </div>
         </section>
       </div>
+      <Analytics />
     </main>
   );
 }
