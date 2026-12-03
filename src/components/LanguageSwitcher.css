@@ -13,7 +13,7 @@ button {
 }
 
 this causes a linebreak if needed
-*/
+
 
 
 button {
@@ -22,7 +22,7 @@ button {
   white-space: normal;
   overflow-wrap: anywhere;
 }
-/*allows the button to grow naturally with its text, up to the available container width
+allows the button to grow naturally with its text, up to the available container width
 
 In a larger application, I would recommend using a component-specific class, such as .language-switcher__button, instead of styling every button globally.
 */
