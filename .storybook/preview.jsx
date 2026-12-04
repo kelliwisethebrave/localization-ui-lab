@@ -1,9 +1,7 @@
-import { definePreview } from "@storybook/react-vite";
 import "@fontsource-variable/inter";
 import "../src/index.css";
 
-export default definePreview({
-  addons: [],
+export default {
   parameters: {
     controls: {
       matchers: {
@@ -12,4 +10,4 @@ export default definePreview({
       },
     },
   },
-});
+};
