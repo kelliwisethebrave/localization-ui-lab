@@ -102,14 +102,15 @@ export const ExtremeExpansion = {
 export const LongUnbrokenText = {
   args: {
     title: "Spracheinstellungen",
-    description: "Benutzeroberflächenspracheinstellungen",
-    buttonLabel: "Änderungen speichern",
+    description:
+      "BenutzeroberflächenspracheinstellungenStandardkonfigurationsverwaltung",
+    buttonLabel: "Alle Spracheinstellungen speichern",
   },
   parameters: {
     docs: {
       description: {
         story:
-          "This German variation demonstrates what might happen when long words without line breaks or spaces are included in a layout. Developers should check word wrapping and line breaking parameters.",
+          "This synthetic stress test uses an unusually long, unbroken German compound word to expose intrinsic sizing and text wrapping issues. Developers should verify that the content wraps without causing horizontal overflow, particularly near responsive breakpoints.",
       },
     },
   },
