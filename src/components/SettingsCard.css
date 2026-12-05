@@ -5,10 +5,14 @@
   justify-content: space-between;
 }
 
+.settings-card .cardText {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
 .settings-card__title {
   font-weight: 600;
   margin: 0 0 4px;
-  overflow-wrap: anywhere;
 }
 
 .settings-card__description {
@@ -24,7 +28,7 @@
   background-color: var(--color-surface);
   color: var(--color-text);
   max-width: 100%;
-  overflow-wrap: anywhere;
+  overflow-wrap: anywhere; /*Allows otherwise unbreakable strings to wrap when necessary.*/
   text-wrap: balance;
 }
 
