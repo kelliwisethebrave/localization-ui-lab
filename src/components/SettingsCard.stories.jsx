@@ -50,6 +50,22 @@ export const English = {
   },
 };
 
+export const French = {
+  args: {
+    title: "Paramètres de langue",
+    description: "Gérez votre langue d’affichage préférée.",
+    buttonLabel: "Enregistrer les modifications",
+  },
+  parameters: {
+    docs: {
+      description: {
+        story:
+          "This French variation demonstrates text expansion in multilingual UI layouts, particularly in the action button. The French button label contains more than twice as many characters as its English equivalent. Developers should verify text wrapping, overflow, and responsive button positioning across viewport sizes.",
+      },
+    },
+  },
+};
+
 export const German = {
   args: {
     title: "Spracheinstellungen",
@@ -61,6 +77,39 @@ export const German = {
       description: {
         story:
           "This German variation demonstrates text expansion in multilingual UI layouts. The German button label contains approximately 67% more characters than its English equivalent. Developers should verify text wrapping, overflow, and responsive button positioning across viewport sizes.",
+      },
+    },
+  },
+};
+
+export const ExtremeExpansion = {
+  args: {
+    title: "Language and regional display preferences",
+    description:
+      "Manage your preferred display language and regional formatting preferences for all available application features.",
+    buttonLabel: "Save all language preference changes",
+  },
+  parameters: {
+    docs: {
+      description: {
+        story:
+          "This German variation stress-tests the layout with a long, unbroken compound word. Developers should verify that long strings wrap appropriately without causing horizontal overflow, clipping, or unintended changes to the component layout.",
+      },
+    },
+  },
+};
+
+export const LongUnbrokenText = {
+  args: {
+    title: "Spracheinstellungen",
+    description: "Benutzeroberflächenspracheinstellungen",
+    buttonLabel: "Änderungen speichern",
+  },
+  parameters: {
+    docs: {
+      description: {
+        story:
+          "This German variation demonstrates what might happen when long words without line breaks or spaces are included in a layout. Developers should check word wrapping and line breaking parameters.",
       },
     },
   },
