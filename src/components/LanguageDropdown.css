@@ -1,0 +1,60 @@
+.languageDropdown {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  inline-size: 100%;
+  max-inline-size: 20rem;
+}
+
+.languageDropdown label {
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.languageDropdown select {
+  inline-size: 100%;
+  min-block-size: 44px;
+  padding-block: 0.625rem;
+  padding-inline: 0.75rem;
+
+  font: inherit;
+  color: #1f2937;
+  background-color: #ffffff;
+
+  border: 1px solid #6b7280;
+  border-radius: 0.375rem;
+  cursor: pointer;
+
+  transition: border-color 150ms ease;
+
+  appearance: none;
+  -webkit-appearance: none;
+
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%231f2937' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+
+  background-repeat: no-repeat;
+  background-position: right 0.75rem center;
+  background-size: 1rem;
+
+  padding-inline-end: 2.5rem;
+}
+
+.languageDropdown select:hover {
+  border-color: #374151;
+}
+
+.languageDropdown select:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 3px;
+  border-color: #2563eb;
+}
+
+.languageDropdown select:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.languageDropdown p {
+  margin: 0;
+  font-size: 0.875rem;
+}

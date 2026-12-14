@@ -1,9 +1,11 @@
 import LanguageSelector from "./components/LanguageSelector";
 import LanguageSwitcher from "./components/LanguageSwitcher";
 import SettingsCard from "./components/SettingsCard";
+import LanguageDropdown from "./components/LanguageDropdown";
 import "./App.css";
 import { Languages } from "lucide-react";
 import { Analytics } from "@vercel/analytics/react";
+
 
 function App() {
   const translations = {
@@ -45,6 +47,13 @@ function App() {
           <p className="demo-description">Reusable language selection</p>
           <div className="demo-preview">
             <LanguageSelector />
+          </div>
+        </section>
+                <section className="demo-panel">
+          <h2>Language Selector Dropdown</h2>
+          <p className="demo-description">Reusable language selection</p>
+          <div className="demo-preview">
+            <LanguageDropdown />
           </div>
         </section>
 
