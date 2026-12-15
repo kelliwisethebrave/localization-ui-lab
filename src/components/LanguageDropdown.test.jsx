@@ -119,18 +119,19 @@ describe("LanguageDropdown", () => {
 
     expect(dropdowns[0]).toHaveValue("fr");
     expect(dropdowns[1]).toHaveValue("de");
-    //alternately
+    // alternately - only this one or the other can be active in one test 
+    // without resetting
     //
-    const [firstDropdown, secondDropdown] = screen.getAllByRole("combobox", {
-      name: /select language/i,
-    });
+    // const [firstDropdown, secondDropdown] = screen.getAllByRole("combobox", {
+    //   name: /select language/i,
+    // });
 
-    expect(firstDropdown).toHaveValue("en");
-    expect(secondDropdown).toHaveValue("en");
+    // expect(firstDropdown).toHaveValue("en");
+    // expect(secondDropdown).toHaveValue("en");
 
-    await user.selectOptions(firstDropdown, "fr");
+    // await user.selectOptions(firstDropdown, "fr");
 
-    expect(firstDropdown).toHaveValue("fr");
-    expect(secondDropdown).toHaveValue("en");
+    // expect(firstDropdown).toHaveValue("fr");
+    // expect(secondDropdown).toHaveValue("en");
   });
 });
